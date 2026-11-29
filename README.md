@@ -54,40 +54,28 @@ I specialise in transforming ideas into **polished software**. My **ability and 
 ## My Dev Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-293%20hrs%2054%20mins-blue?style=flat)
-
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-52%20hrs%2030%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                98 commits          ████████░░░░░░░░░░░░░░░░░   30.34 % 
-🌆 Daytime                92 commits          ███████░░░░░░░░░░░░░░░░░░   28.48 % 
-🌃 Evening                126 commits         ██████████░░░░░░░░░░░░░░░   39.01 % 
-🌙 Night                  7 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
+🌞 Morning                99 commits          ████████░░░░░░░░░░░░░░░░░   30.56 % 
+🌆 Daytime                92 commits          ███████░░░░░░░░░░░░░░░░░░   28.40 % 
+🌃 Evening                126 commits         ██████████░░░░░░░░░░░░░░░   38.89 % 
+🌙 Night                  7 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   02.16 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   31 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
-Tuesday                  13 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.02 % 
-Wednesday                42 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.00 % 
-Thursday                 49 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.17 % 
-Friday                   45 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
-Saturday                 105 commits         ████████░░░░░░░░░░░░░░░░░   32.51 % 
-Sunday                   38 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
+Monday                   32 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.88 % 
+Tuesday                  13 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 % 
+Wednesday                42 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.96 % 
+Thursday                 49 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.12 % 
+Friday                   45 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.89 % 
+Saturday                 105 commits         ████████░░░░░░░░░░░░░░░░░   32.41 % 
+Sunday                   38 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.73 % 
 ```
 
-
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-No Activity Tracked This Week
-
-🔥 Editors: 
-No Activity Tracked This Week
-```
 
 🤖 **AI Coding This Week** 
 

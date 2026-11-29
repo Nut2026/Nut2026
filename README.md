@@ -52,10 +52,8 @@ I specialise in transforming ideas into **polished software**. My **ability and 
 [![Inkscape](https://img.shields.io/badge/Inkscape-000000?logo=inkscape&logoColor=white)](https://inkscape.org/) [![ibisPaint](https://img.shields.io/badge/ibisPaint-FF6B6B?logo=ibispaint&logoColor=white)](https://ibispaint.com/) [![Microsoft Clipchamp](https://img.shields.io/badge/Clipchamp-0078D4?logo=clipchamp&logoColor=white)](https://clipchamp.com/)
 
 ## My Dev Stats
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-293%20hrs%2054%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-52%20hrs%2030%20mins-blue?style=flat)
+<!--START_SECTION:waka-->
 
 **I'm an Early 🐤** 
 
@@ -77,25 +75,11 @@ Saturday                 105 commits         ████████░░░�
 Sunday                   30 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.62 % 
 ```
 
-
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-No Activity Tracked This Week
-
-🔥 Editors: 
-No Activity Tracked This Week
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-
 <!--END_SECTION:waka-->
+
+📊 **My Editor in the Past Week!** 
+
+![Hackatime Stats](https://github-readme-stats.hackclub.dev/api/wakatime?username=79224&api_domain=hackatime.hackclub.com&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8&bg_color=0e1626&title_color=f57a5d&text_color=ffffff&icon_color=f57a5d&range=last_7_days)
 
 ## Let's Build Amazingz Together
 

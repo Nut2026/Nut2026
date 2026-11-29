@@ -15,9 +15,6 @@ jobs:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
           
           # To show
-          SHOW_TOTAL_CODE_TIME: "True"
-          SHOW_LANGUAGE: "True"
-          SHOW_EDITORS: "True"
           SHOW_DAYS_OF_WEEK: "True"
           SHOW_COMMIT: "True"
           
@@ -32,3 +29,9 @@ jobs:
           
           SHOW_UPDATED_DATE: "False"
           COMMIT_MESSAGE: "Updated WakaTime stats"
+
+          # As a result of moving to Hackatime
+          SHOW_TOTAL_CODE_TIME: "False"
+          SHOW_LANGUAGE: "False"
+          SHOW_EDITORS: "False"
+          

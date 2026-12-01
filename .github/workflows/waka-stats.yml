@@ -32,6 +32,6 @@ jobs:
 
           # As a result of moving to Hackatime
           SHOW_TOTAL_CODE_TIME: "False"
+          SHOW_AI_CODE_TIME: "False"
           SHOW_LANGUAGE: "False"
           SHOW_EDITORS: "False"
-          

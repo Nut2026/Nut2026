@@ -54,26 +54,24 @@ I specialise in transforming ideas into **polished software**. My **ability and 
 ## My Dev Stats
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-52%20hrs%2030%20mins-blue?style=flat)
-
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                122 commits         █████████░░░░░░░░░░░░░░░░   35.16 % 
-🌆 Daytime                94 commits          ███████░░░░░░░░░░░░░░░░░░   27.09 % 
-🌃 Evening                124 commits         █████████░░░░░░░░░░░░░░░░   35.73 % 
-🌙 Night                  7 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 % 
+🌞 Morning                123 commits         █████████░░░░░░░░░░░░░░░░   35.34 % 
+🌆 Daytime                94 commits          ███████░░░░░░░░░░░░░░░░░░   27.01 % 
+🌃 Evening                124 commits         █████████░░░░░░░░░░░░░░░░   35.63 % 
+🌙 Night                  7 commits           █░░░░░░░░░░░░░░░░░░░░░░░░   02.01 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   40 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.53 % 
-Tuesday                  30 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.65 % 
-Wednesday                42 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.10 % 
-Thursday                 49 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.12 % 
-Friday                   45 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.97 % 
-Saturday                 103 commits         ███████░░░░░░░░░░░░░░░░░░   29.68 % 
-Sunday                   38 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.95 % 
+Monday                   40 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
+Tuesday                  31 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.91 % 
+Wednesday                42 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.07 % 
+Thursday                 49 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.08 % 
+Friday                   45 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.93 % 
+Saturday                 103 commits         ███████░░░░░░░░░░░░░░░░░░   29.60 % 
+Sunday                   38 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.92 % 
 ```
 
 

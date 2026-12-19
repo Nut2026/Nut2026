@@ -57,21 +57,21 @@ I specialise in transforming ideas into **polished software**. My **ability and 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                190 commits         ██████████░░░░░░░░░░░░░░░   39.92 % 
-🌆 Daytime                115 commits         ██████░░░░░░░░░░░░░░░░░░░   24.16 % 
-🌃 Evening                164 commits         █████████░░░░░░░░░░░░░░░░   34.45 % 
-🌙 Night                  7 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
+🌞 Morning                192 commits         ██████████░░░░░░░░░░░░░░░   40.17 % 
+🌆 Daytime                115 commits         ██████░░░░░░░░░░░░░░░░░░░   24.06 % 
+🌃 Evening                164 commits         █████████░░░░░░░░░░░░░░░░   34.31 % 
+🌙 Night                  7 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.46 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   62 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.03 % 
-Tuesday                  54 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.34 % 
-Wednesday                72 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.13 % 
-Thursday                 63 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.24 % 
-Friday                   75 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.76 % 
-Saturday                 104 commits         █████░░░░░░░░░░░░░░░░░░░░   21.85 % 
-Sunday                   46 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.66 % 
+Monday                   62 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.97 % 
+Tuesday                  54 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.30 % 
+Wednesday                72 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.06 % 
+Thursday                 63 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.18 % 
+Friday                   75 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
+Saturday                 106 commits         ██████░░░░░░░░░░░░░░░░░░░   22.18 % 
+Sunday                   46 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.62 % 
 ```
 
 
